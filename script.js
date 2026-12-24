@@ -16,14 +16,14 @@
       category: "ai",
       categoryLabel: "AI & RAG",
       metric: "B.Tech Major",
-      desc: "Question-answering app over PDFs, websites, and YouTube transcripts with grounded answers powered by ChromaDB and DeepSeek-R1.",
+      desc: "Group project (team of 3): question answering over PDFs, websites and YouTube videos. My part: the RAG pipeline.",
       summary:
-        "Built as my B.Tech (AI & ML) major project at LNCT Bhopal (2025–26). UniSum extracts content from PDFs, web URLs, and YouTube links, chunks and embeds it into per-source ChromaDB collections, and answers strictly from retrieved context using DeepSeek-R1.",
+        "B.Tech (AI & ML) major project at LNCT Bhopal (2025–26), built by a team of 3. My part was the RAG pipeline: text chunking, embeddings, ChromaDB retrieval and grounded prompting with DeepSeek-R1.",
       highlights: [
-        "Supports three ingestion sources: PyMuPDF (PDF), WebBaseLoader (web pages), and youtube-transcript-api.",
-        "Chunks documents with RecursiveCharacterTextSplitter (450 chars, 50 overlap) and embeds via all-MiniLM-L6-v2.",
-        "Retrieves top-k chunks (5 for PDF, 10 for web/video) and instructs DeepSeek-R1 to answer only from context or reply 'no'.",
-        "Decoupled FastAPI/Uvicorn backend with an interactive Streamlit frontend."
+        "My part: chunking with RecursiveCharacterTextSplitter (450 characters, 50 overlap).",
+        "My part: all-MiniLM-L6-v2 embeddings stored in a separate ChromaDB collection per source.",
+        "My part: top-k retrieval (5 for PDF, 10 for web and video) and a DeepSeek-R1 prompt restricted to the retrieved context.",
+        "Whole team project: a FastAPI backend and Streamlit interface for PDF, web and YouTube sources."
       ],
       tags: ["FastAPI", "Streamlit", "LangChain", "ChromaDB", "DeepSeek-R1", "PyMuPDF"],
       repo: "https://github.com/tarun-tripathi/UniSum",
