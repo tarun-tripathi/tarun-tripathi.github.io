@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tarun Tripathi — Python Developer, Data Analysis &amp; AI/ML</title>
+  <meta name="description" content="Portfolio of Tarun Tripathi — B.Tech CSE (AI/ML) graduate in Bengaluru building Python software, SQL data pipelines, analytics dashboards, and practical AI/LLM applications." />
+  <meta name="author" content="Tarun Tripathi" />
+  <meta property="og:title" content="Tarun Tripathi — Python Developer, Data Analysis &amp; AI/ML" />
+  <meta property="og:description" content="Featured work including MTSL Intel (NLP-to-SQL investment analytics prototype), UniSum (multi-source RAG), ML benchmarks, and a tested Python OOP portfolio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tarun-tripathi.github.io/" />
+  <meta property="og:image" content="https://tarun-tripathi.github.io/assets/images/mtsl-dashboard.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://tarun-tripathi.github.io/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("tt-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Tarun Tripathi — Home">
+        <span class="brand-mark" aria-hidden="true">TT</span>
+        <span>Tarun Tripathi</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#work">Featured Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+        </button>
+
+        <a class="btn btn-secondary btn-sm nav-resume-desktop" href="assets/Tarun_Tripathi_Resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Resume
+        </a>
+
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="#work">Featured Work</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary" href="assets/Tarun_Tripathi_Resume.pdf" target="_blank" rel="noopener" style="width:100%;">
+        Download Resume (PDF)
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-meta">Bengaluru, India &nbsp;·&nbsp; Python Developer &amp; Data Analysis</p>
+          <h1 class="hero-title">
+            Building practical Python software, data pipelines &amp; <em>applied AI</em> workflows.
+          </h1>
+          <p class="hero-lead">
+            I’m Tarun Tripathi, a B.Tech Computer Science (AI/ML) graduate with hands-on internship experience in data preparation, SQL validation, and natural-language querying. I turn messy datasets into clean, testable tools that are easy to explore and verify.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">
+              View Selected Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="assets/Tarun_Tripathi_Resume.pdf" target="_blank" rel="noopener">
+              Download Resume
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/tarun-tripathi" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/tarun-tripathi-ml/" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="mailto:taruntripathi7654@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              taruntripathi7654@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile snapshot">
+          <p class="hero-card-label">Profile Snapshot</p>
+          <ul class="fact-list">
+            <li class="fact-item">
+              <span class="fact-key">Focus</span>
+              <span class="fact-val">Python, SQL, Power BI &amp; AI/ML</span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-key">Internship</span>
+              <span class="fact-val">AI/ML Intern @ MTSL (2026)</span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-key">Degree</span>
+              <span class="fact-val">B.Tech CSE, LNCT Bhopal (2026)</span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-key">Open Source</span>
+              <span class="fact-val tabular">15 public GitHub repos</span>
+            </li>
+            <li class="fact-item">
+              <span class="fact-key">Target Roles</span>
+              <span class="fact-val">Python Dev · Data Analyst · AI/ML</span>
+            </li>
+          </ul>
+          <div class="hero-card-footer">
+            <span>Flagship live demo</span>
+            <a href="https://mtsl-intel.streamlit.app/" target="_blank" rel="noopener">mtsl-intel.streamlit.app ↗</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Case Study: MTSL Intel -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <span class="eyebrow">Featured Case Study</span>
+            <h2 class="section-title">MTSL Intel — Investment Analytics Platform</h2>
+            <p class="section-desc">
+              A full-stack Python &amp; PostgreSQL analytics prototype extended from my AI/ML internship work, combining data quality pipelines, interactive dashboards, and multilingual NLP-to-SQL querying.
+            </p>
+          </div>
+        </header>
+
+        <article class="case-study reveal">
+          <div class="case-top">
+            <div class="case-body">
+              <div>
+                <h3 class="case-title">From raw Excel workbooks to auditable SQL answers</h3>
+                <p class="case-subtitle">Rule-based SQL generation + Google Gemini 2.5 Flash fallback</p>
+                <p class="case-text">
+                  MTSL Intel ingests a five-year capital investment planning workbook, validates every row through 11 HARD/SOFT checks, isolates bad records in quarantine, and serves dashboards, exports, and a conversational query assistant over PostgreSQL.
+                </p>
+                <ul class="case-highlights">
+                  <li><strong>8 cleaning rules &amp; audit log</strong> preserving distinct line items while removing exact duplicates.</li>
+                  <li><strong>Multilingual query routing</strong> across English, Hindi, Hinglish, and German with transparent SQL output.</li>
+                  <li><strong>Read-only guardrails</strong> using PostgreSQL read-only transactions and a 15-second statement timeout.</li>
+                  <li><strong>Verified by CI</strong> with a regression test suite running on GitHub Actions via <code>unittest</code>.</li>
+                </ul>
+              </div>
+
+              <div style="display:grid; gap:1rem;">
+                <div class="case-tags" aria-label="Technologies used">
+                  <span class="tag">Python</span>
+                  <span class="tag">Pandas</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">SQLAlchemy</span>
+                  <span class="tag">Streamlit</span>
+                  <span class="tag">Plotly</span>
+                  <span class="tag">Gemini 2.5 Flash</span>
+                  <span class="tag">ReportLab</span>
+                </div>
+
+                <div class="case-actions">
+                  <a class="btn btn-primary btn-sm" href="https://mtsl-intel.streamlit.app/" target="_blank" rel="noopener">
+                    Open Live Demo ↗
+                  </a>
+                  <a class="btn btn-secondary btn-sm" href="https://github.com/tarun-tripathi/MTSL-Intel" target="_blank" rel="noopener">
+                    View Source Code ↗
+                  </a>
+                </div>
+
+                <p class="case-note">
+                  <strong>Demo data notice:</strong> The public repository uses illustrative demonstration data, not Motherson’s actual investment or operational records. All figures shown in screenshots are sample outputs.
+                </p>
+              </div>
+            </div>
+
+            <div class="case-visual">
+              <div class="view-tabs" role="tablist" aria-label="MTSL Intel screenshots">
+                <button class="view-tab active" role="tab" aria-selected="true" data-shot="dashboard" type="button">
+                  Dashboard View
+                </button>
+                <button class="view-tab" role="tab" aria-selected="false" data-shot="chatbot" type="button">
+                  Chatbot View
+                </button>
+              </div>
+
+              <div class="shot-frame">
+                <img
+                  id="mtsl-shot-dashboard"
+                  class="active"
+                  src="assets/images/mtsl-dashboard.png"
+                  alt="MTSL Intel Streamlit dashboard showing key metrics, budget by company bar chart, and investment by category donut chart"
+                  width="1440"
+                  height="746"
+                />
+                <img
+                  id="mtsl-shot-chatbot"
+                  src="assets/images/mtsl-chatbot.png"
+                  alt="MTSL Intel Investment Data Chatbot supporting plain English, Hindi, Hinglish, and German questions"
+                  width="1440"
+                  height="746"
+                />
+              </div>
+
+              <p class="shot-caption">
+                <span id="mtsl-caption">Budget breakdowns by company, region, fiscal year, and investment category (illustrative data).</span>
+                <span>Streamlit · Plotly</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- 4-Layer Architecture Strip -->
+          <div class="pipeline-strip" aria-label="MTSL Intel four-layer data pipeline">
+            <div class="pipeline-step">
+              <div class="pipeline-num">01 / INGESTION</div>
+              <h4 class="pipeline-name">Read &amp; Standardise</h4>
+              <p class="pipeline-desc">Loads configured Excel sheets and normalises column headers for downstream processing.</p>
+            </div>
+            <div class="pipeline-step">
+              <div class="pipeline-num">02 / CLEANING</div>
+              <h4 class="pipeline-name">8 Rules + Audit Log</h4>
+              <p class="pipeline-desc">Handles nulls, placeholders, value fixes, and exact duplicates with sampled change logs.</p>
+            </div>
+            <div class="pipeline-step">
+              <div class="pipeline-num">03 / VALIDATION</div>
+              <h4 class="pipeline-name">11 Checks + Quarantine</h4>
+              <p class="pipeline-desc">Separates rows failing HARD rules into quarantine with explicit failure reasons.</p>
+            </div>
+            <div class="pipeline-step">
+              <div class="pipeline-num">04 / POSTGRESQL</div>
+              <h4 class="pipeline-name">Linked Relational Schema</h4>
+              <p class="pipeline-desc">Serves <code>investments</code>, <code>investment_budget</code>, monthly cashflows, and quarantine tables.</p>
+            </div>
+          </div>
+
+          <!-- Interactive Multilingual SQL Example Preview -->
+          <div class="sql-preview">
+            <div class="sql-preview-head">
+              <div>
+                <h4 class="sql-preview-title">Illustrative NLP-to-SQL Routing Preview</h4>
+                <p class="sql-preview-sub">Switch languages to inspect how MTSL Intel maps questions to read-only SQL queries.</p>
+              </div>
+              <div class="lang-pills" role="tablist" aria-label="Question language examples">
+                <button class="lang-pill active" role="tab" aria-selected="true" data-lang="en" type="button">English</button>
+                <button class="lang-pill" role="tab" aria-selected="false" data-lang="hi" type="button">Hindi</button>
+                <button class="lang-pill" role="tab" aria-selected="false" data-lang="hinglish" type="button">Hinglish</button>
+                <button class="lang-pill" role="tab" aria-selected="false" data-lang="de" type="button">German</button>
+              </div>
+            </div>
+
+            <div class="sql-grid">
+              <div class="sql-prompt-box">
+                <div>
+                  <span class="sql-prompt-label">Sample User Question</span>
+                  <p class="sql-prompt-text" id="sql-question">“Top 5 plants by total budget in FY 2025/26”</p>
+                </div>
+                <span class="sql-route" id="sql-route">Route: Rule-based intent parser → read-only transaction</span>
+              </div>
+              <pre class="sql-code-box" id="sql-output" aria-live="polite"><code><span class="cm">-- Deterministic SQL preview (PostgreSQL read-only)</span>
+<span class="kw">SELECT</span> i.plant_name,
+       <span class="kw">SUM</span>(b.budget_amount) <span class="kw">AS</span> total_budget
+<span class="kw">FROM</span> investments i
+<span class="kw">JOIN</span> investment_budget b <span class="kw">ON</span> b.investment_id = i.id
+<span class="kw">WHERE</span> b.fiscal_year = <span class="str">'FY 2025/26'</span>
+<span class="kw">GROUP BY</span> i.plant_name
+<span class="kw">ORDER BY</span> total_budget <span class="kw">DESC</span>
+<span class="kw">LIMIT</span> 5;</code></pre>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Archive -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <span class="eyebrow">Selected Repositories</span>
+            <h2 class="section-title">Projects &amp; Engineering Practice</h2>
+            <p class="section-desc">
+              Spanning retrieval-augmented AI systems, supervised machine learning notebooks, workflow automation, and a tested Python OOP portfolio backed by SQLite and CSV persistence.
+            </p>
+          </div>
+          <a class="btn-link" href="https://github.com/tarun-tripathi?tab=repositories" target="_blank" rel="noopener">
+            All 15 repositories on GitHub →
+          </a>
+        </header>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">
+            All <span class="filter-count" data-count="all"></span>
+          </button>
+          <button class="filter-btn" data-filter="ai" type="button">
+            AI &amp; RAG <span class="filter-count" data-count="ai"></span>
+          </button>
+          <button class="filter-btn" data-filter="data" type="button">
+            Data &amp; ML <span class="filter-count" data-count="data"></span>
+          </button>
+          <button class="filter-btn" data-filter="oop" type="button">
+            Python OOP <span class="filter-count" data-count="oop"></span>
+          </button>
+          <button class="filter-btn" data-filter="systems" type="button">
+            Automation &amp; Systems <span class="filter-count" data-count="systems"></span>
+          </button>
+        </div>
+
+        <div class="projects-grid reveal" id="projects-grid">
+          <!-- Rendered dynamically by script.js so filters, counts, and modals share one clean source of truth -->
+        </div>
+
+        <!-- Verified ML Benchmark Card -->
+        <div class="benchmark-panel reveal" aria-labelledby="benchmark-heading">
+          <div>
+            <span class="eyebrow">Verified ML Result</span>
+            <h3 class="benchmark-title" id="benchmark-heading">California Housing Regression Comparison</h3>
+            <p class="benchmark-text">
+              From <code>house-price-prediction-ml</code>: three regression models evaluated on the same held-out 20% test split (20,640 districts, 8 features, target in $100k units). Random Forest captures non-linear interactions between location, income, and price.
+            </p>
+            <div class="benchmark-controls" role="tablist" aria-label="Choose evaluation metric">
+              <button class="metric-btn active" data-metric="r2" role="tab" aria-selected="true" type="button">R² (higher is better)</button>
+              <button class="metric-btn" data-metric="rmse" role="tab" aria-selected="false" type="button">RMSE (lower is better)</button>
+            </div>
+          </div>
+
+          <div class="chart-bars" id="ml-chart" aria-live="polite">
+            <div class="bar-row" data-model="lr">
+              <div class="bar-label-row">
+                <span class="bar-model">Linear Regression <small>StandardScaler</small></span>
+                <span class="bar-value tabular" id="val-lr">0.576</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" id="bar-lr" style="width: 57.6%"></div></div>
+            </div>
+
+            <div class="bar-row" data-model="dt">
+              <div class="bar-label-row">
+                <span class="bar-model">Decision Tree</span>
+                <span class="bar-value tabular" id="val-dt">0.622</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" id="bar-dt" style="width: 62.2%"></div></div>
+            </div>
+
+            <div class="bar-row best" data-model="rf">
+              <div class="bar-label-row">
+                <span class="bar-model">Random Forest <small>100 trees · best</small></span>
+                <span class="bar-value tabular" id="val-rf">0.805</span>
+              </div>
+              <div class="bar-track"><div class="bar-fill" id="bar-rf" style="width: 80.5%"></div></div>
+            </div>
+
+            <p class="bar-caption" id="chart-caption">
+              Explains ~80.5% of variance in median house value on the test set (random_state=42).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <span class="eyebrow">Background</span>
+            <h2 class="section-title">Experience, Education &amp; Certifications</h2>
+          </div>
+        </header>
+
+        <div class="exp-grid reveal">
+          <div>
+            <h3 class="sub-heading">Internship Experience</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <p class="timeline-period">February 2026 – May 2026</p>
+                <h4 class="timeline-role">AI/ML Engineer Intern</h4>
+                <p class="timeline-org">Motherson Technology Services Limited · Noida, India</p>
+                <ul class="timeline-bullets">
+                  <li><strong>Data preparation:</strong> Processed an investment-planning workbook containing 5,246 rows and 125 columns; standardised headers, handled missing values, and prepared clean records for database loading.</li>
+                  <li><strong>Data validation:</strong> Loaded processed data into SQLite and checked record counts, company and regional distributions, budget totals, and missing values.</li>
+                  <li><strong>NLP-to-SQL chatbot:</strong> Built a Python-based natural-language querying prototype using Ollama and Mistral with few-shot prompting to translate questions into SQL queries.</li>
+                  <li><strong>Result interpretation:</strong> Implemented Python-generated summaries of query outputs to make results easier to understand and reduce unsupported AI-generated explanations.</li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <p class="timeline-period">Session 2025 – 2026</p>
+                <h4 class="timeline-role">B.Tech Major Project — UniSum</h4>
+                <p class="timeline-org">Lakshmi Narain College of Technology · Bhopal, India</p>
+                <ul class="timeline-bullets">
+                  <li>Architected a multi-source Retrieval-Augmented Generation (RAG) system spanning PDFs, web pages, and YouTube transcripts with grounded prompting via DeepSeek-R1.</li>
+                  <li>Separated the FastAPI inference/ingestion backend from the Streamlit frontend using ChromaDB and <code>all-MiniLM-L6-v2</code> embeddings.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="sub-heading">Education</h3>
+            <div class="edu-list" style="margin-bottom: 2rem;">
+              <div class="edu-card">
+                <h4 class="edu-degree">B.Tech, Computer Science Engineering (AI/ML)</h4>
+                <p class="edu-school">Lakshmi Narain College of Technology, Bhopal, MP</p>
+                <p class="edu-meta tabular">2022 – 2026</p>
+              </div>
+              <div class="edu-card">
+                <h4 class="edu-degree">Higher Secondary (Class XII)</h4>
+                <p class="edu-school">S.B. College, Ara, Bihar</p>
+                <p class="edu-meta tabular">2018 – 2020</p>
+              </div>
+              <div class="edu-card">
+                <h4 class="edu-degree">Secondary School (Class X)</h4>
+                <p class="edu-school">S.T.S.V. International School, Ara, Bihar</p>
+                <p class="edu-meta tabular">2017 – 2018</p>
+              </div>
+            </div>
+
+            <h3 class="sub-heading">Certifications</h3>
+            <div class="edu-list">
+              <div class="edu-card">
+                <h4 class="edu-degree">Introduction to Cybersecurity</h4>
+                <p class="edu-school">Cisco Networking Academy / LNCT Group of Colleges</p>
+                <p class="edu-meta tabular">6 hours · 07 August 2025</p>
+              </div>
+              <div class="edu-card">
+                <h4 class="edu-degree">Exploring Networking with Cisco Packet Tracer</h4>
+                <p class="edu-school">Cisco Networking Academy</p>
+                <p class="edu-meta tabular">3 hours · 07 August 2025</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <span class="eyebrow">Capabilities</span>
+            <h2 class="section-title">Technical Toolkit</h2>
+            <p class="section-desc">
+              Focused on reliable Python code, relational databases, analytical reporting, and practical AI tooling.
+            </p>
+          </div>
+        </header>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3 class="skill-group-title">Programming &amp; Databases</h3>
+            <p class="skill-group-desc">Core languages, object-oriented design, and relational querying.</p>
+            <div class="skill-tags">
+              <span class="skill-tag core">Python</span>
+              <span class="skill-tag core">Oracle SQL</span>
+              <span class="skill-tag core">PostgreSQL</span>
+              <span class="skill-tag core">SQLite</span>
+              <span class="skill-tag">OOP &amp; Design</span>
+              <span class="skill-tag">Exception &amp; File Handling</span>
+              <span class="skill-tag">Joins &amp; Subqueries</span>
+              <span class="skill-tag">Window Functions</span>
+              <span class="skill-tag">HTML5 &amp; CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Java (fundamentals)</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Data Analysis &amp; BI</h3>
+            <p class="skill-group-desc">Cleaning, validation, exploratory analysis, and dashboard storytelling.</p>
+            <div class="skill-tags">
+              <span class="skill-tag core">Pandas</span>
+              <span class="skill-tag core">NumPy</span>
+              <span class="skill-tag core">Power BI</span>
+              <span class="skill-tag core">Plotly</span>
+              <span class="skill-tag">Matplotlib</span>
+              <span class="skill-tag">Seaborn</span>
+              <span class="skill-tag">Data Cleaning &amp; ETL</span>
+              <span class="skill-tag">Data Validation</span>
+              <span class="skill-tag">Exploratory Data Analysis</span>
+              <span class="skill-tag">KPI Reporting</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">AI, Machine Learning &amp; LLMs</h3>
+            <p class="skill-group-desc">Classical ML models, RAG pipelines, and grounded natural-language querying.</p>
+            <div class="skill-tags">
+              <span class="skill-tag core">Scikit-learn</span>
+              <span class="skill-tag core">RAG Pipelines</span>
+              <span class="skill-tag core">NLP-to-SQL</span>
+              <span class="skill-tag">Google Gemini 2.5 Flash</span>
+              <span class="skill-tag">LangChain</span>
+              <span class="skill-tag">ChromaDB</span>
+              <span class="skill-tag">Ollama &amp; Mistral</span>
+              <span class="skill-tag">DeepSeek-R1</span>
+              <span class="skill-tag">Few-Shot Prompting</span>
+              <span class="skill-tag">Sentence Transformers</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Frameworks, Testing &amp; Tools</h3>
+            <p class="skill-group-desc">Web interfaces, API backends, automation, and developer workflow.</p>
+            <div class="skill-tags">
+              <span class="skill-tag core">Streamlit</span>
+              <span class="skill-tag core">FastAPI</span>
+              <span class="skill-tag core">Git &amp; GitHub</span>
+              <span class="skill-tag">GitHub Actions</span>
+              <span class="skill-tag">SQLAlchemy</span>
+              <span class="skill-tag">unittest</span>
+              <span class="skill-tag">Jupyter Notebook</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">BeautifulSoup4</span>
+              <span class="skill-tag">WeasyPrint &amp; Jinja2</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Beyond Code -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-header reveal">
+          <div>
+            <span class="eyebrow">About</span>
+            <h2 class="section-title">How I Approach Engineering &amp; Data</h2>
+          </div>
+        </header>
+
+        <div class="about-grid reveal">
+          <div class="about-copy">
+            <p>
+              I like software that stays honest about its data. During my internship at Motherson Technology Services Limited, I saw how much reliability matters before a language model ever sees a question — standardising columns, checking totals against SQLite, and separating bad rows so summaries stay grounded instead of guessing.
+            </p>
+            <p>
+              Whether I’m writing a modular Python OOP system with <code>Decimal</code> precision and unit tests, comparing regression models on housing data, or wiring up a multi-source RAG pipeline, I focus on readable structure, clear separation of logic from I/O, and reproducible documentation.
+            </p>
+            <p>
+              I’m currently based in Bengaluru and looking for entry-level roles in <strong>Python Development</strong>, <strong>Data Analysis</strong>, and <strong>Applied AI/ML</strong> where I can contribute to dependable data workflows and keep learning from strong engineering teams.
+            </p>
+          </div>
+
+          <aside class="beyond-card" aria-label="Beyond code">
+            <h3 class="beyond-title">Beyond the terminal</h3>
+
+            <div class="beyond-item">
+              <p class="beyond-label">Writing &amp; Books</p>
+              <p class="beyond-text">
+                Self-published author of two books, including a <a href="https://play.google.com/store/books/details/TARUN_TRIPATHI_%E0%A4%AF_%E0%A4%A6?id=YURNEQAAQBAJ" target="_blank" rel="noopener">Hindi poetry collection</a> released as an e-book on Google Play Books.
+              </p>
+            </div>
+
+            <div class="beyond-item">
+              <p class="beyond-label">Thin Doctrine</p>
+              <p class="beyond-text">
+                Publishing notes and short-form thoughts across
+                <a href="https://www.youtube.com/@thindoctrine" target="_blank" rel="noopener">YouTube</a>,
+                <a href="https://www.instagram.com/thindoctrine/" target="_blank" rel="noopener">Instagram</a>, and
+                <a href="https://x.com/thindoctrine" target="_blank" rel="noopener">X</a>.
+              </p>
+            </div>
+
+            <div class="beyond-item">
+              <p class="beyond-label">Languages</p>
+              <p class="beyond-text">English &amp; Hindi — comfortable collaborating across technical writing and communication.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div>
+            <span class="eyebrow">Get in Touch</span>
+            <h2 class="contact-title">Let’s talk about Python, Data, or AI roles.</h2>
+            <p class="contact-text">
+              Open to entry-level opportunities, internships, and collaborative projects. Feel free to email me directly or connect on LinkedIn and GitHub.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-row">
+              <span class="email-chip" id="email-text">taruntripathi7654@gmail.com</span>
+              <button class="btn btn-secondary btn-sm" id="copy-email" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                Copy
+              </button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+              <a class="btn btn-primary btn-sm" href="mailto:taruntripathi7654@gmail.com">Send Email</a>
+              <a class="btn btn-secondary btn-sm" href="https://www.linkedin.com/in/tarun-tripathi-ml/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/tarun-tripathi" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="btn btn-secondary btn-sm" href="assets/Tarun_Tripathi_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0;">© <span id="year">2026</span> Tarun Tripathi · Built with plain HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/tarun-tripathi" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/tarun-tripathi-ml/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/Tarun_Tripathi_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal-backdrop" role="presentation">
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <span class="project-category" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button class="icon-btn" id="modal-close" type="button" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <p class="modal-summary" id="modal-summary"></p>
+
+      <h4 class="modal-section-title">Key Engineering Highlights</h4>
+      <ul class="modal-list" id="modal-highlights"></ul>
+
+      <h4 class="modal-section-title">Tech Stack</h4>
+      <div class="case-tags" id="modal-tags"></div>
+
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
