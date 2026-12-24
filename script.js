@@ -652,4 +652,17 @@
      ------------------------------------------------------------------------ */
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* ------------------------------------------------------------------------
+     13. Live Public Repository Count (static number stays if the API fails)
+     ------------------------------------------------------------------------ */
+  fetch("https://api.github.com/users/tarun-tripathi")
+    .then((res) => (res.ok ? res.json() : null))
+    .then((user) => {
+      if (!user || !Number.isInteger(user.public_repos)) return;
+      document.querySelectorAll("[data-repo-count]").forEach((el) => {
+        el.textContent = String(user.public_repos);
+      });
+    })
+    .catch(() => {});
 })();
