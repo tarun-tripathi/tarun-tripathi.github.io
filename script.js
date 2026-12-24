@@ -211,21 +211,21 @@
       demo: null
     },
     {
-      id: "runner-server",
-      title: "RunnerServer (Java HTTP)",
-      category: "systems",
-      categoryLabel: "Systems",
-      metric: "Plain Java",
-      desc: "Lightweight multithreaded HTTP server built from raw sockets and ExecutorService with path-traversal protection and logging.",
+      id: "python-mastery",
+      title: "Python Mastery Practice",
+      category: "oop",
+      categoryLabel: "Python",
+      metric: "605 Questions",
+      desc: "Question bank in 30 sections, from Python fundamentals to interview-style coding, with automatic tests and answers.",
       summary:
-        "Built in plain Java (no frameworks) to understand how web servers work under the hood: TCP sockets, HTTP request parsing, thread pools, static file serving, and POST body handling.",
+        "A structured Python practice repository that can be used in Google Colab or locally. Learners fill in empty functions, run pytest to check them, and compare with the provided solutions.",
       highlights: [
-        "Handles concurrent clients via a configurable fixed ExecutorService thread pool (default 8 threads).",
-        "Serves static GET assets from www/ and echoes parsed POST bodies at /echo with proper status codes (200, 403, 404, 405).",
-        "Normalises requested paths to block ../ directory traversal and logs every request to server.log."
+        "605 questions across 30 sections, 401 of them with automatic pytest checks.",
+        "Covers fundamentals, data structures, OOP, decorators, generators, file and exception handling, and SQL connectivity.",
+        "Includes a Colab notebook, separate question and solution files, and theory questions."
       ],
-      tags: ["Java 11+", "Sockets", "Multithreading", "HTTP"],
-      repo: "https://github.com/tarun-tripathi/RunnerServer",
+      tags: ["Python", "pytest", "Google Colab", "Jupyter"],
+      repo: "https://github.com/tarun-tripathi/python-mastery-practice",
       demo: null
     }
   ];
