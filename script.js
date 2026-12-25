@@ -26,7 +26,7 @@
         "Original local path remains available separately: FastAPI + ChromaDB with DeepSeek-R1 through Hugging Face.",
         "Team project supports PDF, public webpage and YouTube transcript sources; public demo has usage limits and is not a production service."
       ],
-      tags: ["Python", "Streamlit", "FastAPI", "PostgreSQL", "Supabase", "pgvector", "FastEmbed", "Gemini", "ChromaDB (local)", "DeepSeek-R1 (local)", "LangChain", "PyMuPDF"],
+      tags: ["Python", "Streamlit", "Supabase", "pgvector", "PostgreSQL", "FastEmbed", "Gemini", "FastAPI (local)", "ChromaDB (local)", "DeepSeek-R1 (local)", "LangChain", "PyMuPDF"],
       repo: "https://github.com/tarun-tripathi/UniSum",
       demo: "https://unisum.streamlit.app/"
     },
