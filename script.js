@@ -16,18 +16,19 @@
       category: "ai",
       categoryLabel: "AI & RAG",
       metric: "B.Tech Major",
-      desc: "Group project (team of 3): question answering over PDFs, websites and YouTube videos. My part: the RAG pipeline.",
+      desc: "Team-built multi-source RAG assistant for PDFs, public webpages and YouTube captions, with a hosted Streamlit demo.",
       summary:
-        "B.Tech (AI & ML) major project at LNCT Bhopal (2025–26), built by a team of 3. My part was the RAG pipeline: text chunking, embeddings, ChromaDB retrieval and grounded prompting with DeepSeek-R1.",
+        "B.Tech (AI & ML) major project at LNCT Bhopal (2025–26), built by a team of 3. My documented contribution covers the RAG pipeline: text chunking, embeddings, vector retrieval and grounded prompting. The repository retains the original local FastAPI + ChromaDB path and adds a separate cloud Streamlit path using Supabase PostgreSQL with pgvector and Gemini.",
       highlights: [
-        "My part: chunking with RecursiveCharacterTextSplitter (450 characters, 50 overlap).",
-        "My part: all-MiniLM-L6-v2 embeddings stored in a separate ChromaDB collection per source.",
-        "My part: top-k retrieval (5 for PDF, 10 for web and video) and a DeepSeek-R1 prompt restricted to the retrieved context.",
-        "Whole team project: a FastAPI backend and Streamlit interface for PDF, web and YouTube sources."
+        "RAG pipeline contribution: RecursiveCharacterTextSplitter with 450-character chunks and 50-character overlap.",
+        "Shared embedding model: all-MiniLM-L6-v2 (384 dimensions); the cloud path generates embeddings with FastEmbed/ONNX.",
+        "Cloud deployment path: Streamlit app, Supabase PostgreSQL + pgvector similarity retrieval, and Gemini answer generation.",
+        "Original local path remains available separately: FastAPI + ChromaDB with DeepSeek-R1 through Hugging Face.",
+        "Team project supports PDF, public webpage and YouTube transcript sources; public demo has usage limits and is not a production service."
       ],
-      tags: ["FastAPI", "Streamlit", "LangChain", "ChromaDB", "DeepSeek-R1", "PyMuPDF"],
+      tags: ["Python", "Streamlit", "FastAPI", "PostgreSQL", "Supabase", "pgvector", "FastEmbed", "Gemini", "ChromaDB (local)", "DeepSeek-R1 (local)", "LangChain", "PyMuPDF"],
       repo: "https://github.com/tarun-tripathi/UniSum",
-      demo: null
+      demo: "https://unisum.streamlit.app/"
     },
     {
       id: "simplifiq",
