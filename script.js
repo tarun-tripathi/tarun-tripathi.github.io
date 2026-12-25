@@ -273,6 +273,7 @@
               <button class="detail-trigger" type="button" data-project-id="${escapeHtml(p.id)}">
                 Details →
               </button>
+              ${p.demo ? `<a href="${escapeHtml(p.demo)}" target="_blank" rel="noopener">Live Demo ↗</a>` : ""}
               <a href="${escapeHtml(p.repo)}" target="_blank" rel="noopener">
                 GitHub ↗
               </a>
