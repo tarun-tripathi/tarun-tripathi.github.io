@@ -326,7 +326,11 @@
     lastTrigger = triggerEl || null;
 
     modalCategory.textContent = `${project.categoryLabel} · ${project.metric}`;
-    modalTitle.textContent = project.title;
+    if (project.showcase) {
+      modalTitle.innerHTML = `<span class="modal-title-text">${escapeHtml(project.title)}</span><a class="btn btn-secondary btn-sm modal-title-showcase" href="${escapeHtml(project.showcase)}" target="_blank" rel="noopener">Showcase ↗</a>`;
+    } else {
+      modalTitle.textContent = project.title;
+    }
     modalSummary.textContent = project.summary;
     modalHighlights.innerHTML = project.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("");
     modalTags.innerHTML = project.tags.map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("");
@@ -334,9 +338,6 @@
     const actions = [];
     if (project.id === "unisum" && project.demo) {
       actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.demo)}" target="_blank" rel="noopener">Live Demo ↗</a>`);
-      if (project.showcase) {
-        actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.showcase)}" target="_blank" rel="noopener">Showcase ↗</a>`);
-      }
       actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.repo)}" target="_blank" rel="noopener">View Repository on GitHub ↗</a>`);
     } else {
       actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.repo)}" target="_blank" rel="noopener">View Repository on GitHub ↗</a>`);

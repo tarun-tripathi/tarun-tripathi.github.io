@@ -1621,6 +1621,20 @@ button {
   font-weight: 500;
   line-height: 1.2;
   letter-spacing: -0.02em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+}
+
+.modal-title-showcase {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  letter-spacing: normal;
+  line-height: 1.1;
+  padding: 0.35rem 0.7rem;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .modal-summary {
