@@ -22,13 +22,14 @@
       highlights: [
         "RAG pipeline contribution: RecursiveCharacterTextSplitter with 450-character chunks and 50-character overlap.",
         "Shared embedding model: all-MiniLM-L6-v2 (384 dimensions); the cloud path generates embeddings with FastEmbed/ONNX.",
-        "Cloud deployment path: Streamlit app, Supabase PostgreSQL + pgvector similarity retrieval, and Gemini answer generation.",
+        "Cloud deployment path: redesigned light-mode Streamlit workspace (Enter-to-submit queries, per-source Q&A history, live session sources sidebar), Supabase PostgreSQL + pgvector similarity retrieval, and Gemini answer generation.",
         "Original local path remains available separately: FastAPI + ChromaDB with DeepSeek-R1 through Hugging Face.",
-        "Team project supports PDF, public webpage and YouTube transcript sources; public demo has usage limits and is not a production service."
+        "Includes an interactive GitHub Pages showcase site; public demo has usage limits and is intended for non-confidential sample material."
       ],
       tags: ["Python", "Streamlit", "Supabase", "pgvector", "PostgreSQL", "FastEmbed", "Gemini", "FastAPI (local)", "ChromaDB (local)", "DeepSeek-R1 (local)", "LangChain", "PyMuPDF"],
       repo: "https://github.com/tarun-tripathi/UniSum",
-      demo: "https://unisum.streamlit.app/"
+      demo: "https://unisum.streamlit.app/",
+      showcase: "https://tarun-tripathi.github.io/UniSum/"
     },
     {
       id: "simplifiq",
@@ -333,6 +334,9 @@
     const actions = [];
     if (project.id === "unisum" && project.demo) {
       actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.demo)}" target="_blank" rel="noopener">Live Demo ↗</a>`);
+      if (project.showcase) {
+        actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.showcase)}" target="_blank" rel="noopener">Showcase ↗</a>`);
+      }
       actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.repo)}" target="_blank" rel="noopener">View Repository on GitHub ↗</a>`);
     } else {
       actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.repo)}" target="_blank" rel="noopener">View Repository on GitHub ↗</a>`);
