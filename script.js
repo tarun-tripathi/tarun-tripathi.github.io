@@ -330,11 +330,15 @@
     modalHighlights.innerHTML = project.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join("");
     modalTags.innerHTML = project.tags.map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("");
 
-    const actions = [
-      `<a class="btn btn-primary btn-sm" href="${escapeHtml(project.repo)}" target="_blank" rel="noopener">View Repository on GitHub ↗</a>`
-    ];
-    if (project.demo) {
-      actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.demo)}" target="_blank" rel="noopener">Live Demo ↗</a>`);
+    const actions = [];
+    if (project.id === "unisum" && project.demo) {
+      actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.demo)}" target="_blank" rel="noopener">Live Demo ↗</a>`);
+      actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.repo)}" target="_blank" rel="noopener">View Repository on GitHub ↗</a>`);
+    } else {
+      actions.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.repo)}" target="_blank" rel="noopener">View Repository on GitHub ↗</a>`);
+      if (project.demo) {
+        actions.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.demo)}" target="_blank" rel="noopener">Live Demo ↗</a>`);
+      }
     }
     actions.push(`<button class="btn btn-secondary btn-sm" type="button" id="modal-dismiss-btn">Close</button>`);
     modalActions.innerHTML = actions.join("");
